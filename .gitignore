@@ -69,8 +69,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -110,9 +108,9 @@ dist
 .DS_Store
 
 # IDE's
-.vscode/
 .idea/
 
 # GraphQL directories
 build/
 generated/
+config.bat
